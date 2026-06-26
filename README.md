@@ -12,7 +12,7 @@ in the AI Interview System orchestrator.
 | Intern Name | Smit Chaudhari |
 | Task Number | Task 4 |
 | Captain | Shweta Sonar |
-| Date Given | 11/06/2026 |
+| Date Given | 24/06/2026 |
 
 ## Objective
 Compare API Key, JWT, and OAuth2 authentication patterns and recommend
